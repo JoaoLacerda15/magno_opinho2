@@ -1,0 +1,13 @@
+- escambinho_local.js = Quando marcasse o local e fosse aceito por ambos o escambo comentará na tela
+
+- escambinho_proposta.js = Quando é aceito a proposta é iniciado o chat e o escambinho envia uma mensagem explicando qual a próxima etapa para a troca
+
+- contraProposta.js = PopUp Solicitar uma contraProposta/proposta para o trocador.
+
+- requisicaoTroca.js = Mensagem com a requisicao para a troca
+
+- propostaLocal.js = PopUp para marcar local de troca.
+
+- requisicaoLocal.js = Solicitar um local para a troca no chat.
+
+- recusarPopUp.js = Confirmar recusar proposta.
